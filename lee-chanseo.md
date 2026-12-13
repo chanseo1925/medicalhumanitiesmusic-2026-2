@@ -13,7 +13,7 @@ Composer: Bill Withers, William Salter, Ralph MacDonald
  Among Arthur W. Frank's three types, the narrative in Meet Joe Black aligns most closely with a quest narrative, as it confronts finitude and loss not merely as defeat but as an occasion to discover deeper meaning in human connection. This is most clearly shown in the mid-film garden party scene where Joe and Susan dance together in silence. As the noisy party fades into gentle piano and string melodies, their joined hands and exchanged glances replace spoken words, allowing them to inhabit the fleeting present with tenderness rather than fear. In this scene, the music does not erase the reality of impending parting, but serves as a bridge that transforms vulnerability and limitation into shared presence and care.
  If you wish to extend this reflection to another work, I recommend watching the film [Departures](https://www.youtube.com/watch?v=S7hWAqAOXSE), which offers wordless mourning and dignity through the melodies of a cello in the face of death and farewell. It is a work that delicately illuminates how, when confronting finitude and loss without evasion, music and devoted gestures complete a profound care and solidarity beyond words.
 
-  <img src="./lee-chanseo.png" alt="At a garden party glowing in the dusk light, two people hold hands and gaze at each other, dancing quietly as the blurred crowd fades around them." style="width:25%;" />
+<img src="./lee-chanseo.png" alt="At a garden party glowing in the dusk light, two people hold hands and gaze at each other, dancing quietly as the blurred crowd fades around them." style="width:25%;" />
 
 ## My Funeral Music
 
